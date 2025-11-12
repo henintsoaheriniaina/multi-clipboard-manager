@@ -4,7 +4,7 @@ This lightweight Python script enhances your clipboard functionality by turning 
 
 Perfect for repetitive data transfer tasks, such as filling forms or moving data between columns where the order is critical.
 
----
+
 
 ## 🚀 How It Works
 
@@ -17,7 +17,6 @@ The core principle is:
 
 2.  **Pasting:** When you press `Ctrl+V`, the script retrieves the oldest item from its queue, temporarily sets it to the system clipboard, simulates a paste action, and then removes it from the queue.
 
----
 
 ## ⚙️ Installation and Requirements
 
@@ -43,7 +42,7 @@ This lightweight Python script enhances your clipboard functionality by turning 
 
 Perfect for repetitive data transfer tasks, such as filling forms or moving data between columns where the order is critical.
 
----
+
 
 ## 🚀 How It Works
 
@@ -56,7 +55,7 @@ The core principle is:
 
 2.  **Pasting:** When you press `Ctrl+V`, the script retrieves the oldest item from its queue, temporarily sets it to the system clipboard, simulates a paste action, and then removes it from the queue.
 
----
+
 
 ## ⚙️ Installation and Requirements
 
@@ -75,12 +74,7 @@ pip install keyboard pyperclip
 
 You can run the script from your terminal:
 
-python your_script_name.py
-
-
-*(Replace `your_script_name.py` with the actual name of your file.)*
-
----
+python multi-clipboard-manager.py
 
 ## ⌨️ Usage (Hotkeys)
 
@@ -92,13 +86,11 @@ Once the script is running, it operates in the background and uses the following
 | **`Ctrl + V`** | **Sequential Paste** | Pastes the **first** item from the queue (FIFO). If the queue is empty, it executes the default system paste. | 
 | **`Ctrl + Shift + C`** | **Clear Queue** | Empties the entire sequential queue instantly. | 
 
----
 
 ## 🛑 Stopping the Script
 
 To stop the utility, simply close the terminal window where the script is running. The `keyboard.wait()` function keeps the process active until the window is closed or the process is manually terminated.
 
----
 
 ## ⚠️ Important Notes
 
